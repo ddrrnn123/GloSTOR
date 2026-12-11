@@ -1,0 +1,10 @@
+# VALIS baseline: a separate Python environment (it also needs libvips and a Java runtime).
+valis-wsi==1.2.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+shapely==2.1.2
+opencv-contrib-python-headless==4.9.0.80
+pillow==12.3.0
+torch==2.14.1
+pyvips==3.1.1
